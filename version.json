@@ -1,10 +1,10 @@
 {
-  "version": "0.99.37",
-  "fecha": "29/12/2026",
+  "version": "0.99.38",
+  "fecha": "31/12/2026",
   "novedades": [
-    "Los juveniles se entrenan pulsando ENTRENAR y suben cuando están preparados",
-    "Televisión, plus de ascenso y merchandising en 2ª B",
-    "Los filiales ya no juegan la Copa y el campeón de Europa defiende su título"
+    "Modo RESUMEN rehecho: el resultado sale de lo que hacen las chapas",
+    "Desglose en Clasificación y Caja, e historial completo de las ofertas",
+    "Clausulazos solo en agosto y enero, y nueva versión para el navegador"
   ],
   "enlace": "https://foro.pcfsite.com/t/747"
 }
